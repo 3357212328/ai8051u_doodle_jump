@@ -1,0 +1,7 @@
+Objects/
+Listings/
+build.log
+*.uvopt
+*.uvgui.*
+*.bak
+*.tmp
